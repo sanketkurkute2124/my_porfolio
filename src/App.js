@@ -310,6 +310,11 @@ function Projects() {
       title: "Weather Forecast App",
       description: "Weather app consuming API data",
       url: "https://weather-forecast.example.com"
+    },
+    {
+      title: "Complete Crud App",
+      description: "Complete crud  app consuming API data",
+      url: "https://complete-crud-app-iynu-8mv88s7p3-sankets-projects-f0cbb597.vercel.app/"
     }
   ];
 
